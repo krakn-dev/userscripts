@@ -4,8 +4,8 @@
 // @description Clicker Bot for Clickpocalypse2
 // @include     http://minmaxia.com/c2/
 // @include     https://minmaxia.com/c2/
-// @include     file:///C:/Users/Krakin/Documents/Games/CLICKPOCALYPSE2/default.html
-// @version     1.8.0
+// @include     file:///*/CLICKPOCALYPSE2/default.html
+// @version     1.8.1
 // @grant       none
 // @require     https://code.jquery.com/jquery-3.1.0.slim.min.js
 // ==/UserScript==
