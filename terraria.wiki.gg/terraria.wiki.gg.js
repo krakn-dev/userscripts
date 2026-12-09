@@ -3,7 +3,7 @@
 // @namespace    https://terraria.wiki.gg/
 // @version      1.0.4
 // @description  Pins the left sidebar (+ TOC) while scrolling. Makes H2 sections collapsible.
-// @author       krakn-dev
+// @author       Krakn
 // @license      MIT
 // @icon         https://terraria.wiki.gg/favicon.ico
 // @match        https://terraria.wiki.gg/*
