@@ -5,7 +5,7 @@ This repository contains userscripts I use on Tampermonkey for various sites and
 
 ## Clickpocalypse2 Auto
 
-For [Clickpocalypse2](http://minmaxia.com/c2/). A personalized fork of [Clickpocalypse2Clicker](https://github.com/Clickpocalypse2Clicker/Clickpocalypse2Clicker).
+For [Clickpocalypse2](http://minmaxia.com/c2/). A personalized fork of [Clickpocalypse2Clicker](https://github.com/dimecoin/Clickpocalypse2Clicker) by dimecoin, MIT licensed; its notice is in `clickpocalypse2/LICENSE-Clickpocalypse2Clicker`.
 
 ## pkmn-idle++
 
@@ -28,3 +28,7 @@ For [terraria.wiki.gg](https://terraria.wiki.gg/).
 - `Install userscript extension (Tampermonkey, Greasemonkey, etc.)`
 - `Add the script you want.`
 - `>;)`
+
+## License
+
+[MIT](LICENSE). The Clickpocalypse2 script also keeps its original author's MIT notice.
