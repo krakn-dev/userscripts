@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Terraria Wiki.gg Tweaks
 // @namespace    https://terraria.wiki.gg/
-// @version      1.0.4
+// @version      1.0.5
 // @description  Pins the left sidebar (+ TOC) while scrolling. Makes H2 sections collapsible.
 // @author       Krakn
 // @license      MIT
@@ -9,8 +9,8 @@
 // @match        https://terraria.wiki.gg/*
 // @grant        none
 // @run-at       document-idle
-// @updateURL    https://raw.githubusercontent.com/krkn-dev/userscripts/main/terraria.wiki.gg/terraria.wiki.gg.js
-// @downloadURL  https://raw.githubusercontent.com/krkn-dev/userscripts/main/terraria.wiki.gg/terraria.wiki.gg.js
+// @updateURL    https://raw.githubusercontent.com/krakn-dev/userscripts/main/terraria.wiki.gg/terraria.wiki.gg.js
+// @downloadURL  https://raw.githubusercontent.com/krakn-dev/userscripts/main/terraria.wiki.gg/terraria.wiki.gg.js
 // ==/UserScript==
 
 (function () {

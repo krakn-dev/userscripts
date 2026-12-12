@@ -1,0 +1,10 @@
+# Changes here will be overwritten by Copier; do not edit by hand.
+_commit: v1.0.0
+_src_path: https://github.com/krakn-dev/repo-template
+build: ''
+description: Userscripts for various sites and games
+license: mit
+name: userscripts
+stack: none
+verify: bash tests/check.sh
+visibility: public
